@@ -1,0 +1,65 @@
+import type { ProjectItem } from '../types/portfolio';
+
+export const projectsData: ProjectItem[] = [
+  {
+    id: 'project-tobainsight',
+    title: 'Tourism Web Chatbot (TobaInsight)',
+    summary:
+      'Developed an LLM-powered Lake Toba tourism recommendation chatbot using ReactJS and FastAPI, integrating a Neo4j-backed Hybrid Graph-RAG architecture for external context retrieval to overcome data sparsity.',
+    role: 'AI & Full-Stack Developer',
+    categoryTags: ['AI / LLM', 'Graph-RAG', 'Full-Stack'],
+    category: 'Full-Stack',
+    technologies: ['ReactJS', 'FastAPI', 'Neo4j', 'Python'],
+    liveUrl: 'https://tobainsight.tech/',
+    repositoryUrl: 'https://github.com/WinfreyNainggolan01',
+    isGithub: false,
+    thumbnail: 'project-tobainsight.jpg',
+    youtubeUrl: 'https://youtu.be/wLoG79b3z5c',
+    featured: true,
+  },
+  {
+    id: 'project-pasarku',
+    title: 'PasarKu App',
+    summary:
+      'Built a digital marketplace ecosystem for local UMKMs using Flutter and Express.js REST API. Designed a robust modular architecture with DAO/DTO patterns for clean separation of concerns.',
+    role: 'Mobile & Backend Developer',
+    categoryTags: ['Mobile', 'Backend', 'E-Commerce'],
+    category: 'Mobile',
+    technologies: ['Flutter', 'Express.js', 'Node.js', 'REST API'],
+    repositoryUrl: 'https://github.com/WinfreyNainggolan01',
+    isGithub: true,
+    thumbnail: 'project-pasarku.jpg',
+    youtubeUrl: 'https://youtu.be/avMxVCCRdsQ',
+    featured: true,
+  },
+  {
+    id: 'project-inventory',
+    title: 'Modern Android Inventory App',
+    summary:
+      'A practical case study for enterprise Android engineering built with Kotlin, featuring MVVM architecture, Clean Architecture layers, Retrofit network clients, and reactive state management.',
+    role: 'Android Developer',
+    categoryTags: ['Android', 'Clean Arch', 'Kotlin'],
+    category: 'Mobile',
+    technologies: ['Kotlin', 'MVVM', 'Clean Architecture', 'Retrofit'],
+    repositoryUrl: 'https://github.com/WinfreyNainggolan01',
+    isGithub: true,
+    thumbnail: 'project-inventory.jpg',
+    youtubeUrl: 'https://youtube.com/shorts/RKr923Uaj0c',
+    featured: true,
+  },
+  {
+    id: 'project-docker-monitoring',
+    title: 'Containerized Monitoring & Observability with Grafana',
+    summary:
+      'Engineered a multi-container observability pipeline using Docker, Nginx reverse proxy, Prometheus, and Grafana. Monitored an Express.js SSR application with Redis caching and PostgreSQL, featuring realtime metrics for HTTP throughput, cache hit ratio, query latency, and error tracking.',
+    role: 'DevOps Engineer',
+    categoryTags: ['DevOps', 'Docker', 'Monitoring'],
+    category: 'DevOps',
+    technologies: ['Docker', 'Nginx', 'Prometheus', 'Grafana', 'Express.js', 'PostgreSQL', 'Redis'],
+    repositoryUrl: 'https://github.com/WinfreyNainggolan01',
+    isGithub: true,
+    thumbnail: 'project-docker-monitoring.jpg',
+    youtubeUrl: 'https://youtu.be/3Df0DJq9W_M',
+    featured: true,
+  },
+];

@@ -1,0 +1,127 @@
+.tech-stack-section {
+  position: relative;
+}
+
+/* Grid with smooth category transition (PRD Animasi Section 6.5) */
+.technologies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+  transition: opacity var(--motion-fast) var(--ease-standard);
+}
+
+.technologies-grid.is-filtering {
+  opacity: 0;
+}
+
+@media (min-width: 480px) {
+  .technologies-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .technologies-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .technologies-grid {
+    grid-template-columns: repeat(8, 1fr);
+    gap: var(--space-3  );
+  }
+}
+
+/* Tech Tile Hover (PRD Animasi Section 6.5: border to cobalt, icon max 1-2px) */
+.tech-tile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: clamp(1.25rem, 2vw, 1.75rem) 1rem;
+  border-radius: var(--radius-md);
+  text-align: center;
+  transition:
+    transform var(--motion-standard) var(--ease-standard),
+    border-color var(--motion-standard) var(--ease-standard),
+    background-color var(--motion-standard) var(--ease-standard),
+    box-shadow var(--motion-standard) var(--ease-standard);
+}
+
+.tech-tile-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(46, 117, 240, 0.5);
+  background-color: var(--color-surface-hover);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.tech-tile-icon-box {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--motion-fast) var(--ease-standard);
+}
+
+.tech-tile-card:hover .tech-tile-icon-box {
+  transform: translateY(-2px);
+}
+
+.tech-icon-svg {
+  width: 32px;
+  height: 32px;
+  transition: filter var(--motion-fast) var(--ease-standard);
+}
+
+.tech-tile-card:hover .tech-icon-svg {
+  filter: drop-shadow(0 2px 10px rgba(46, 117, 240, 0.35));
+}
+
+.tech-badge-initial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.js-bg {
+  background-color: #f7df1e;
+  color: #000;
+}
+
+.ts-bg {
+  background-color: #3178c6;
+  color: #fff;
+}
+
+.aws-bg {
+  background-color: #ff9900;
+  color: #000;
+  font-size: 0.75rem;
+}
+
+.mysql-bg {
+  background-color: #00758f;
+  color: #fff;
+  font-size: 0.7rem;
+}
+
+.default-bg {
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.tech-tile-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}

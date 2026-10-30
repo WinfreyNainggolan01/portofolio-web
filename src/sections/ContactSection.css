@@ -1,0 +1,127 @@
+.contact-section {
+  position: relative;
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+}
+
+.contact-actions-card {
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  background: linear-gradient(135deg, rgba(9, 12, 18, 0.95) 0%, rgba(16, 21, 30, 0.7) 100%);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+}
+
+.contact-buttons-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.contact-primary-btn {
+  padding: 12px 26px;
+  font-size: 1rem;
+}
+
+.contact-secondary-btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+}
+
+.contact-social-pills {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-left: auto;
+}
+
+@media (max-width: 680px) {
+  .contact-social-pills {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+.social-box-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform var(--motion-standard) var(--ease-standard),
+    background-color var(--motion-standard) var(--ease-standard),
+    box-shadow var(--motion-standard) var(--ease-standard),
+    border-color var(--motion-standard) var(--ease-standard);
+}
+
+.linkedin-box {
+  background-color: #0a66c2;
+  color: #fff;
+}
+
+.linkedin-box:hover {
+  background-color: #004182;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(10, 102, 194, 0.4);
+}
+
+.github-box {
+  background-color: #24292e;
+  border: 1px solid var(--color-border-strong);
+  color: #fff;
+}
+
+.github-box:hover {
+  background-color: #1b1f23;
+  border-color: var(--color-text-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.email-copy-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 8px 16px;
+  background-color: rgba(3, 4, 7, 0.6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  width: fit-content;
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+
+.email-label {
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.email-address {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--color-text-primary);
+}
+
+.copy-email-btn {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-lime);
+  background-color: rgba(212, 255, 36, 0.1);
+  border: 1px solid rgba(212, 255, 36, 0.3);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  transition:
+    background-color var(--motion-fast) var(--ease-standard),
+    transform var(--motion-fast) var(--ease-standard);
+}
+
+.copy-email-btn:hover {
+  background-color: rgba(212, 255, 36, 0.2);
+  transform: translateY(-1px);
+}
